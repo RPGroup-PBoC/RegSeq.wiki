@@ -1,4 +1,4 @@
-Welcome to the RegSeq wiki!
+Welcome to the RegSeq wiki! Use the navigation bar on the right-hand side of this page to read details about the Reg-Seq protocol.
 
 # RegSeq
 
